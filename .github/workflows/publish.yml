@@ -1,0 +1,25 @@
+# Publishes foxapis-mastra to npm with trusted publishing (OIDC) and provenance: no npm token is stored anywhere.
+# The first version of a new npm package must be published once by hand; after that, set the trusted publisher
+# (repository OsakaSaul/foxapis-mastra, workflow publish.yml) in the package settings on npmjs.com.
+name: Publish to npm
+on:
+  release:
+    types: [published]
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      id-token: write    # lets npm check this run's identity instead of a token
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+      - run: npm install
+      - run: npm test
+      - run: npm publish --provenance --access public
