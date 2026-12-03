@@ -1,6 +1,6 @@
 # foxapis-mastra
 
-Seven [Mastra](https://mastra.ai) tools over [FoxAPIs](https://foxapis.com/docs): sourced records about companies and people. Every answer comes back as JSON with its record links.
+Seven [Mastra](https://mastra.ai) tools over [FoxAPIs](https://foxapis.com/docs?ref=gh-mastra): sourced records about companies and people. Every answer comes back as JSON with its record links.
 
 | Tool id | What it returns |
 | --- | --- |
@@ -12,7 +12,7 @@ Seven [Mastra](https://mastra.ai) tools over [FoxAPIs](https://foxapis.com/docs)
 | `foxapis_executive_changes` | Executive appointments and departures from company filings |
 | `foxapis_federal_contract_awards` | US federal contract awards |
 
-Credits are spent from the account of your key; what each call costs is listed at https://foxapis.com/pricing . A call that finds nothing is not charged. A key with free starting credits: https://foxapis.com/trial
+Credits are spent from the account of your key; what each call costs is listed at https://foxapis.com/pricing?ref=gh-mastra . A call that finds nothing is not charged. A key with free starting credits: https://foxapis.com/trial?ref=gh-mastra
 
 ## Install
 
