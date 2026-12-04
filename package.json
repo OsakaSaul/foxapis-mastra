@@ -13,7 +13,7 @@
   },
   "files": ["src", "README.md", "LICENSE"],
   "scripts": {
-    "test": "node --test test/"
+    "test": "node --test"
   },
   "keywords": ["mastra", "foxapis", "tools", "agents", "company-data", "due-diligence"],
   "license": "MIT",
