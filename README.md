@@ -59,3 +59,7 @@ The tests replace `fetch` and need no key. The REST reference is https://foxapis
 ## License
 
 MIT
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
